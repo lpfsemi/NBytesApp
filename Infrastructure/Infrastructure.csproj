@@ -1,0 +1,18 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net7.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="7.0.20" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="7.0.20" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Domain.Abstractions\Domain.Abstractions.csproj" />
+    <ProjectReference Include="..\Domain.Aggregates\Domain.Aggregates.csproj" />
+    <ProjectReference Include="..\Domain.SharedKernel\Domain.SharedKernel.csproj" />
+    <ProjectReference Include="..\Domain.Events\Domain.Events.csproj" />
+    <ProjectReference Include="..\Domain.Specifications\Domain.Specifications.csproj" />
+  </ItemGroup>
+</Project>
